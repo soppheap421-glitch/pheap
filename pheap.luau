@@ -2,8 +2,8 @@ local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
 local VirtualInputManager = game:GetService("VirtualInputManager")
 
 local Window = Rayfield:CreateWindow({
-   Name = "Tase Hub",
-   LoadingTitle = "Tase Hub",
+   Name = "Angkor Hub",
+   LoadingTitle = "Angkor Hub",
    LoadingSubtitle = "by banibacks",
    ConfigurationSaving = {Enabled = false}
 })
